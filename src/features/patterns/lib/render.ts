@@ -3,6 +3,8 @@ import { COLS, ROWS, type DiscState } from '../../../shared/types';
 export const BOARD_WIDTH = 1120;
 export const BOARD_HEIGHT = 488;
 const PADDING_X = 32, PADDING_Y = 46;
+export const CELL_PX = 33;
+export const ORIGIN_X = PADDING_X, ORIGIN_Y = PADDING_Y;
 export function locateCell(x: number, y: number): number | null {
   const col = Math.floor((x - PADDING_X) / 33);
   const row = Math.floor((y - PADDING_Y) / 33);
